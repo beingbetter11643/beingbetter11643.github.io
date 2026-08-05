@@ -30,8 +30,6 @@ const siteData = {
     {
       title: "text2emotion: Lightweight Five-Class Sentiment Analysis",
       titleUrl: "https://doi.org/10.32614/CRAN.package.text2emotion",
-      image: "assets/text2emotion.svg",
-      imageAlt: "text2emotion project preview",
       authors: "<strong>Yusong Zhao</strong>",
       venue: "Project Leader · R package on CRAN",
       year: "2025",
@@ -44,8 +42,6 @@ const siteData = {
     {
       title: "Vintagify: Translating Modern Images into Vintage Styles",
       titleUrl: "https://pypi.org/project/vintagify/",
-      image: "assets/vintagify.svg",
-      imageAlt: "Vintagify project preview",
       authors: "<strong>Yusong Zhao</strong>",
       venue: "Independent Project · Python package on PyPI",
       year: "2025",
@@ -61,7 +57,7 @@ const siteData = {
     {
       title: "PaSBench-Video: A Streaming Video Benchmark for Proactive Safety Warning",
       titleUrl: "https://arxiv.org/abs/2606.02443",
-      image: "assets/pasbench-video.svg",
+      image: "assets/pasbench-video.png",
       imageAlt: "PaSBench-Video benchmark preview",
       authors: "<strong>Yusong Zhao</strong> et al. (first author)",
       venue: "arXiv",
@@ -74,7 +70,7 @@ const siteData = {
     {
       title: "Multi-view Image-to-Buildable-LEGO Generation",
       titleUrl: "#",
-      image: "assets/lego-generation.svg",
+      image: "assets/lego-generation.png",
       imageAlt: "Multi-view image-to-LEGO research preview",
       authors: "<strong>Yusong Zhao</strong> et al. (third author)",
       venue: "Research Project",
@@ -143,11 +139,18 @@ function renderItems(targetId, items) {
 
   target.innerHTML = items
     .map(
-      (item) => `
-        <article class="item">
-          <div class="item-media">
-            <img src="${item.image}" alt="${item.imageAlt || ""}" loading="lazy">
-          </div>
+      (item) => {
+        const media = item.image
+          ? `<div class="item-media">
+              <a href="${item.image}" target="_blank" rel="noreferrer" aria-label="View full-size image for ${item.title}">
+                <img src="${item.image}" alt="${item.imageAlt || ""}" loading="lazy">
+              </a>
+            </div>`
+          : "";
+
+        return `
+        <article class="item${item.image ? "" : " item--text-only"}">
+          ${media}
           <div class="item-copy">
             <a href="${item.titleUrl}"><span class="item-title">${item.title}</span></a><br>
             ${item.authors}<br>
@@ -156,7 +159,8 @@ function renderItems(targetId, items) {
             <p>${item.description}</p>
           </div>
         </article>
-      `
+      `;
+      }
     )
     .join("");
 }

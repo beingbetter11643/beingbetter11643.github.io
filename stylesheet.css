@@ -137,6 +137,10 @@ h2 {
   padding: 16px;
 }
 
+.item-media a {
+  display: block;
+}
+
 .item-media img {
   display: block;
   width: 160px;
@@ -145,6 +149,14 @@ h2 {
   border-radius: 4px;
   box-shadow: 1px 1px 4px rgb(0 0 0 / 15%);
   transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+.item--text-only {
+  grid-template-columns: 1fr;
+}
+
+.item--text-only .item-copy {
+  padding: 8px 16px;
 }
 
 .item:hover .item-media img {
@@ -226,7 +238,11 @@ footer {
   .item-media img {
     width: 100%;
     max-height: 180px;
-    object-fit: cover;
+    object-fit: contain;
+  }
+
+  .item--text-only .item-copy {
+    padding: 8px;
   }
 }
 
