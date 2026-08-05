@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400" role="img" aria-labelledby="title desc">
+  <title id="title">Multi-view Image-to-Buildable-LEGO Generation</title>
+  <desc id="desc">A colorful voxel object assembled from toy bricks</desc>
+  <rect width="640" height="400" fill="#f3f7fb"/>
+  <g stroke="#fff" stroke-width="4" stroke-linejoin="round">
+    <path d="m160 155 68-38 68 38-68 39z" fill="#ffcf33"/>
+    <path d="m160 155 68 39v79l-68-39z" fill="#e3a70b"/>
+    <path d="m296 155-68 39v79l68-39z" fill="#f5bd17"/>
+    <path d="m250 95 68-39 68 39-68 39z" fill="#ef5b45"/>
+    <path d="m250 95 68 39v79l-68-39z" fill="#cf3c36"/>
+    <path d="m386 95-68 39v79l68-39z" fill="#e4493d"/>
+    <path d="m340 190 68-39 68 39-68 39z" fill="#298be2"/>
+    <path d="m340 190 68 39v79l-68-39z" fill="#1772d0"/>
+    <path d="m476 190-68 39v79l68-39z" fill="#1260b2"/>
+    <path d="m250 249 68-39 68 39-68 39z" fill="#59bd73"/>
+    <path d="m250 249 68 39v79l-68-39z" fill="#319b55"/>
+    <path d="m386 249-68 39v79l68-39z" fill="#258847"/>
+  </g>
+  <g fill="#fff" opacity=".45">
+    <ellipse cx="205" cy="147" rx="13" ry="7"/>
+    <ellipse cx="295" cy="87" rx="13" ry="7"/>
+    <ellipse cx="385" cy="182" rx="13" ry="7"/>
+    <ellipse cx="295" cy="241" rx="13" ry="7"/>
+  </g>
+  <text x="320" y="390" text-anchor="middle" fill="#34495e" font-family="Arial,sans-serif" font-size="27" font-weight="700">IMAGE → VOXELS → BUILDABLE BRICKS</text>
+</svg>

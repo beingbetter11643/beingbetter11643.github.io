@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400" role="img" aria-labelledby="title desc">
+  <title id="title">Text2Emotion</title>
+  <desc id="desc">Colorful speech bubbles representing emotions in text</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#eef6ff"/>
+      <stop offset="1" stop-color="#dfe7f4"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="400" fill="url(#bg)"/>
+  <rect x="70" y="65" width="330" height="145" rx="28" fill="#1772d0"/>
+  <path d="m155 205-34 54 78-54" fill="#1772d0"/>
+  <rect x="250" y="205" width="320" height="125" rx="28" fill="#f09228"/>
+  <path d="m480 326 35 43-82-43" fill="#f09228"/>
+  <circle cx="150" cy="135" r="18" fill="#fff" opacity=".9"/>
+  <circle cx="235" cy="135" r="18" fill="#fff" opacity=".9"/>
+  <circle cx="320" cy="135" r="18" fill="#fff" opacity=".9"/>
+  <path d="M335 260c25 30 55 30 80 0" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="330" cy="250" r="7" fill="#fff"/>
+  <circle cx="420" cy="250" r="7" fill="#fff"/>
+  <text x="320" y="382" text-anchor="middle" fill="#26364a" font-family="Arial,sans-serif" font-size="28" font-weight="700">TEXT → EMOTION</text>
+</svg>
