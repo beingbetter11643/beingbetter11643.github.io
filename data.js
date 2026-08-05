@@ -25,12 +25,11 @@ const siteData = {
     { date: "2026", text: 'Received the <strong>SDS Capstone Outstanding Presentation Award (First Prize)</strong>.' }
   ],
 
-  projectsNote: "A selection of projects from my public GitHub profile.",
+  researchNote: "(* and † indicate equal contributions and corresponding authors, respectively.)",
   projects: [
     {
       title: "text2emotion: Lightweight Five-Class Sentiment Analysis",
       titleUrl: "https://doi.org/10.32614/CRAN.package.text2emotion",
-      authors: "<strong>Yusong Zhao</strong>",
       venue: "Project Leader · R package on CRAN",
       year: "2025",
       links: [
@@ -42,7 +41,6 @@ const siteData = {
     {
       title: "Vintagify: Translating Modern Images into Vintage Styles",
       titleUrl: "https://pypi.org/project/vintagify/",
-      authors: "<strong>Yusong Zhao</strong>",
       venue: "Independent Project · Python package on PyPI",
       year: "2025",
       links: [
@@ -59,7 +57,7 @@ const siteData = {
       titleUrl: "https://arxiv.org/abs/2606.02443",
       image: "assets/pasbench-video.png",
       imageAlt: "PaSBench-Video benchmark preview",
-      authors: "<strong>Yusong Zhao</strong> et al. (first author)",
+      authors: "<strong>Yusong Zhao*</strong>, Yuejin Xie*, Youliang Yuan†, Junjie Hu, Juning Guo, Yujiu Yang, Pinjia He†",
       venue: "arXiv",
       year: "2026",
       links: [
@@ -68,11 +66,11 @@ const siteData = {
       description: "A 740-video benchmark for evaluating proactive safety warning in multimodal large language models across driving, healthcare, daily-life, and industrial scenarios. Evaluation of 13 MLLMs reveals substantial challenges in temporal risk reasoning and false-positive control."
     },
     {
-      title: "Multi-view Image-to-Buildable-LEGO Generation",
+      title: "ResemBrick: Brick Reconstruction from Photographs with Perceptual Fidelity and Buildability",
       titleUrl: "#",
       image: "assets/lego-generation.png",
       imageAlt: "Multi-view image-to-LEGO research preview",
-      authors: "<strong>Yusong Zhao</strong> et al. (third author)",
+      authors: "Xilun Chen, Hanwen Wan, <strong>Yusong Zhao</strong>, Zexin Lin, Ruixiang Liao, Xiaoqiang Ji†",
       venue: "Research Project",
       year: "2026",
       links: [],
@@ -81,13 +79,13 @@ const siteData = {
   ],
 
   education: [
-    '<strong>2023.09 - 2027.06 (expected)</strong>, B.Sc. in Statistics, <a href="https://www.cuhk.edu.cn/en">The Chinese University of Hong Kong, Shenzhen</a>. GPA: 3.65/4.0; most recent semester: 3.94/4.0. Selected coursework: Advanced Machine Learning (A), Machine Learning (A-), Statistical Computing (A), Categorical Data Analysis (A), and Data Structures (A-).',
-    '<strong>2025.09 - 2025.12</strong>, Exchange Program, <a href="https://www.upenn.edu/">University of Pennsylvania</a>. Coursework: Deep Generative Models, Large Language Models, Time Series, and Stochastic Processes.'
+    '<strong>2023.09 - 2027.06 (expected)</strong>, B.Sc. in Statistics, <a href="https://www.cuhk.edu.cn/en">The Chinese University of Hong Kong, Shenzhen</a>.',
+    '<strong>2025.09 - 2025.12</strong>, Exchange Program, <a href="https://www.upenn.edu/">University of Pennsylvania</a>.'
   ],
 
   experience: [
-    "<strong>2026.05 - present</strong>, <strong>AI Engineer</strong>, Huawei ADS BU. Built a large-scale autonomous-driving trajectory clustering pipeline with streaming processing, parallel execution, and hierarchical clustering, producing balanced training data for end-to-end model development.",
-    "<strong>2025.06 - 2025.08</strong>, <strong>Algorithm Engineer</strong>, China Telecom Digital Intelligence. Constructed a military-domain knowledge graph with named entity recognition and relation extraction, and developed an intelligent hospital call-routing system integrating ASR, RAG agents, pretraining, and SFT."
+    '<strong>2026.05 - present</strong>, <strong>AI Engineer</strong>, Huawei ADS BU.<span class="entry-detail">Built a large-scale autonomous-driving trajectory clustering pipeline with streaming processing, parallel execution, and hierarchical clustering, producing balanced training data for end-to-end model development.</span>',
+    '<strong>2025.06 - 2025.08</strong>, <strong>Algorithm Engineer</strong>, China Telecom Digital Intelligence.<span class="entry-detail">Constructed a military-domain knowledge graph with named entity recognition and relation extraction, and developed an intelligent hospital call-routing system integrating ASR, RAG agents, pretraining, and SFT.</span>'
   ],
 
   honors: [
@@ -147,13 +145,14 @@ function renderItems(targetId, items) {
               </a>
             </div>`
           : "";
+        const authors = item.authors ? `${item.authors}<br>` : "";
 
         return `
         <article class="item${item.image ? "" : " item--text-only"}">
           ${media}
           <div class="item-copy">
             <a href="${item.titleUrl}"><span class="item-title">${item.title}</span></a><br>
-            ${item.authors}<br>
+            ${authors}
             <em>${item.venue}</em>${item.year ? `, ${item.year}` : ""}<br>
             <div class="item-links">${renderSeparatedLinks(item.links || [])}</div>
             <p>${item.description}</p>
@@ -172,7 +171,7 @@ function renderSimpleList(targetId, items) {
 function renderSite() {
   renderProfile();
   renderNews();
-  byId("projects-note").textContent = siteData.projectsNote;
+  byId("research-note").textContent = siteData.researchNote;
   renderItems("projects-list", siteData.projects);
   renderItems("research-list", siteData.research);
   renderSimpleList("education-list", siteData.education);
