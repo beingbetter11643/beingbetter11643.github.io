@@ -5,7 +5,7 @@
 
 const siteData = {
   profile: {
-    name: "Yusong Zhao",
+    name: "Yusong Zhao (赵郁松)",
     photo: "https://avatars.githubusercontent.com/u/175521266?v=4",
     photoAlt: "Yusong Zhao",
     bio: [
@@ -63,7 +63,7 @@ const siteData = {
       links: [
         { label: "arXiv", url: "https://arxiv.org/abs/2606.02443" }
       ],
-      description: "A 740-video benchmark for evaluating proactive safety warning in multimodal large language models across driving, healthcare, daily-life, and industrial scenarios. Evaluation of 13 MLLMs reveals substantial challenges in temporal risk reasoning and false-positive control."
+      description: "A 740-video benchmark for evaluating proactive safety warning in multimodal large language models across driving, healthcare, daily-life, and industrial scenarios."
     },
     {
       title: "ResemBrick: Brick Reconstruction from Photographs with Perceptual Fidelity and Buildability",
@@ -74,7 +74,7 @@ const siteData = {
       venue: "Research Project",
       year: "2026",
       links: [],
-      description: "A pipeline that reconstructs buildable LEGO assemblies from multi-view images. My contribution focuses on Gaussian-based 3D representations, DINOv2 saliency distillation, TSDF meshes, and learned surface-band voxel completion with oracle distillation and annealed STE."
+      description: "A pose-free framework for reconstructing buildable LEGO models of single objects from multi-view images."
     }
   ],
 
