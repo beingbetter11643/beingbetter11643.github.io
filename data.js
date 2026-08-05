@@ -64,8 +64,8 @@ const siteData = {
       image: "assets/pasbench-video.svg",
       imageAlt: "PaSBench-Video benchmark preview",
       authors: "<strong>Yusong Zhao</strong> et al. (first author)",
-      venue: "arXiv · EMNLP 2026 submission",
-      year: "",
+      venue: "arXiv",
+      year: "2026",
       links: [
         { label: "arXiv", url: "https://arxiv.org/abs/2606.02443" }
       ],
@@ -77,8 +77,8 @@ const siteData = {
       image: "assets/lego-generation.svg",
       imageAlt: "Multi-view image-to-LEGO research preview",
       authors: "<strong>Yusong Zhao</strong> et al. (third author)",
-      venue: "AAAI 2027 submission",
-      year: "",
+      venue: "Research Project",
+      year: "2026",
       links: [],
       description: "A pipeline that reconstructs buildable LEGO assemblies from multi-view images. My contribution focuses on Gaussian-based 3D representations, DINOv2 saliency distillation, TSDF meshes, and learned surface-band voxel completion with oracle distillation and annealed STE."
     }
