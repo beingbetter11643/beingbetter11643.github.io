@@ -10,7 +10,7 @@ const siteData = {
     photoAlt: "Yusong Zhao",
     bio: [
       'I am a senior undergraduate student in <strong>Statistics</strong> at <a href="https://www.cuhk.edu.cn/en">The Chinese University of Hong Kong, Shenzhen</a>, supervised by Prof. <a href="https://pinjiahe.github.io/">Pinjia He</a>. I was an exchange student at the <a href="https://www.upenn.edu/">University of Pennsylvania</a>.',
-      'My research focuses on <strong>AI safety and AI agents</strong>. I am also interested in computer vision. I previously interned as an AI engineer at <strong>Huawei ADS BU</strong>.'
+      'My research focuses on <strong>AI safety, AI agents, and data-centric AI</strong>. I am also interested in computer vision. I previously interned as an AI engineer at <strong>Huawei ADS BU</strong>.'
     ],
     links: [
       { label: "Email", url: "mailto:yusongzhao@link.cuhk.edu.cn" },
