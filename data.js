@@ -29,6 +29,15 @@ const siteData = {
   researchNote: "(* and † indicate equal contributions and corresponding authors, respectively.)",
   projects: [
     {
+      title: "2nd RoCo Challenge @ IROS 2026: Brick Assembly",
+      titleUrl: "https://rocochallenge.github.io/RoCo-IROS2026/",
+      venue: "3rd in simulation · On-site finalist",
+      links: [
+        { label: "Brick Assembly track", url: "https://rocochallenge.github.io/RoCo-IROS2026/brick_assembly_overview.html" }
+      ],
+      description: "Contributed to a closed-loop robotic system for autonomous LEGO assembly. Developed two RGB-D networks to estimate grasp errors and in-hand brick pose, using point clouds to correct placements and slip feedback to adjust the pressing motion."
+    },
+    {
       title: "text2emotion: Lightweight Five-Class Sentiment Analysis",
       titleUrl: "https://doi.org/10.32614/CRAN.package.text2emotion",
       venue: "Project Leader · R package on CRAN",
@@ -87,14 +96,14 @@ const siteData = {
   ],
 
   experience: [
-    '<strong>2026.05 - 2026.09</strong>, <strong>AI Engineering Intern</strong>, Huawei ADS BU.<span class="entry-detail">Built a large-scale autonomous-driving trajectory clustering pipeline with streaming processing, parallel execution, and hierarchical clustering, producing balanced training data for end-to-end model development.</span>',
+    '<strong>2026.05 - 2026.09</strong>, <strong>AI Engineering Intern</strong>, Model Pre-training Data Team, Huawei ADS BU.<span class="entry-detail">Developed a pretraining data strategy for autonomous driving that used scalable trajectory clustering and data selection to improve long-tail coverage and reduce redundancy across 10 million driving scenes. A model pretrained on half the data matched or exceeded the full-data baseline on 82% of 102 metrics across 21,000 test cases.</span>',
     '<strong>2025.06 - 2025.08</strong>, <strong>Algorithm Engineer</strong>, China Telecom Digital Intelligence.<span class="entry-detail">Constructed a military-domain knowledge graph with named entity recognition and relation extraction, and developed an intelligent hospital call-routing system integrating ASR, RAG agents, pretraining, and SFT.</span>'
   ],
 
   honors: [
-    "<strong>2026</strong>, SDS Capstone Outstanding Presentation Award (First Prize).",
-    "<strong>2024 - 2025</strong>, SDS Programme Dean's List Award.",
-    "<strong>2024 - 2025</strong>, SDS USTF Award; Teaching Assistant for the Optimization course."
+    "<strong>2026</strong>, SDS Capstone 2026 Outstanding Presentation Award (First Prize).",
+    "<strong>2024 - 2026</strong>, SDS Programme Dean's List Award.",
+    "<strong>2024 - 2025</strong>, SDS USTF Award (Teaching Assistant, Optimization Course)."
   ],
 
   skills: [
