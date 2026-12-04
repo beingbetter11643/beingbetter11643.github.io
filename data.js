@@ -68,8 +68,7 @@ const siteData = {
       image: "assets/pasbench-video.png",
       imageAlt: "PaSBench-Video benchmark preview",
       authors: "<strong>Yusong Zhao*</strong>, Yuejin Xie*, Youliang Yuan†, Junjie Hu, Juning Guo, Yujiu Yang, Pinjia He†",
-      venue: "EMNLP",
-      year: "2026",
+      venue: "EMNLP 2026 (Main) · 15.3% acceptance rate",
       links: [
         { label: "ACL Anthology", url: "https://aclanthology.org/2026.emnlp-main.1881/" },
         { label: "arXiv", url: "https://arxiv.org/abs/2606.02443" }
@@ -82,7 +81,7 @@ const siteData = {
       image: "assets/lego-generation.png",
       imageAlt: "Multi-view image-to-LEGO research preview",
       authors: "Xilun Chen, Hanwen Wan, <strong>Yusong Zhao</strong>, Zexin Lin, Ruixiang Liao, Xiaoqiang Ji†",
-      venue: "AAAI 2027 (accepted)",
+      venue: "AAAI 2027 (accepted) · 13.2% acceptance rate",
       links: [
         { label: "arXiv", url: "https://arxiv.org/abs/2608.09597" }
       ],
