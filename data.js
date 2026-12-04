@@ -20,6 +20,7 @@ const siteData = {
   },
 
   news: [
+    { date: "2026.12", text: '<strong>ResemBrick</strong> was accepted to <strong>AAAI 2027</strong>.' },
     { date: "2026.06", text: 'Released <strong>PaSBench-Video</strong>, a streaming-video benchmark for proactive safety warning.' },
     { date: "2026.05", text: 'Joined <strong>Huawei ADS BU</strong> as an AI Engineer.' },
     { date: "2026", text: 'Received the <strong>SDS Capstone Outstanding Presentation Award (First Prize)</strong>.' }
@@ -54,26 +55,28 @@ const siteData = {
   research: [
     {
       title: "PaSBench-Video: A Streaming Video Benchmark for Proactive Safety Warning",
-      titleUrl: "https://arxiv.org/abs/2606.02443",
+      titleUrl: "https://aclanthology.org/2026.emnlp-main.1881/",
       image: "assets/pasbench-video.png",
       imageAlt: "PaSBench-Video benchmark preview",
       authors: "<strong>Yusong Zhao*</strong>, Yuejin Xie*, Youliang Yuan†, Junjie Hu, Juning Guo, Yujiu Yang, Pinjia He†",
-      venue: "arXiv",
+      venue: "EMNLP",
       year: "2026",
       links: [
+        { label: "ACL Anthology", url: "https://aclanthology.org/2026.emnlp-main.1881/" },
         { label: "arXiv", url: "https://arxiv.org/abs/2606.02443" }
       ],
       description: "A 740-video benchmark for evaluating proactive safety warning in multimodal large language models across driving, healthcare, daily-life, and industrial scenarios."
     },
     {
       title: "ResemBrick: Brick Reconstruction from Photographs with Perceptual Fidelity and Buildability",
-      titleUrl: "#",
+      titleUrl: "https://arxiv.org/abs/2608.09597",
       image: "assets/lego-generation.png",
       imageAlt: "Multi-view image-to-LEGO research preview",
       authors: "Xilun Chen, Hanwen Wan, <strong>Yusong Zhao</strong>, Zexin Lin, Ruixiang Liao, Xiaoqiang Ji†",
-      venue: "Research Project",
-      year: "2026",
-      links: [],
+      venue: "AAAI 2027 (accepted)",
+      links: [
+        { label: "arXiv", url: "https://arxiv.org/abs/2608.09597" }
+      ],
       description: "A pose-free framework for reconstructing buildable LEGO models of single objects from multi-view images."
     }
   ],
