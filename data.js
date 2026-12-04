@@ -10,7 +10,7 @@ const siteData = {
     photoAlt: "Yusong Zhao",
     bio: [
       'I am a senior undergraduate student in <strong>Statistics</strong> at <a href="https://www.cuhk.edu.cn/en">The Chinese University of Hong Kong, Shenzhen</a>, supervised by Prof. <a href="https://pinjiahe.github.io/">Pinjia He</a>. I was an exchange student at the <a href="https://www.upenn.edu/">University of Pennsylvania</a>.',
-      'I am currently an AI Engineer at <strong>Huawei ADS BU</strong>. My research interests include multimodal learning, video understanding, 3D vision, and reliable AI systems.'
+      'My research focuses on <strong>AI safety and AI agents</strong>. I am also interested in computer vision. I previously interned as an AI engineer at <strong>Huawei ADS BU</strong>.'
     ],
     links: [
       { label: "Email", url: "mailto:yusongzhao@link.cuhk.edu.cn" },
@@ -22,7 +22,7 @@ const siteData = {
   news: [
     { date: "2026.12", text: '<strong>ResemBrick</strong> was accepted to <strong>AAAI 2027</strong>.' },
     { date: "2026.06", text: 'Released <strong>PaSBench-Video</strong>, a streaming-video benchmark for proactive safety warning.' },
-    { date: "2026.05", text: 'Joined <strong>Huawei ADS BU</strong> as an AI Engineer.' },
+    { date: "2026.05", text: 'Joined <strong>Huawei ADS BU</strong> as an AI engineering intern.' },
     { date: "2026", text: 'Received the <strong>SDS Capstone Outstanding Presentation Award (First Prize)</strong>.' }
   ],
 
@@ -87,7 +87,7 @@ const siteData = {
   ],
 
   experience: [
-    '<strong>2026.05 - present</strong>, <strong>AI Engineer</strong>, Huawei ADS BU.<span class="entry-detail">Built a large-scale autonomous-driving trajectory clustering pipeline with streaming processing, parallel execution, and hierarchical clustering, producing balanced training data for end-to-end model development.</span>',
+    '<strong>2026.05 - 2026.09</strong>, <strong>AI Engineering Intern</strong>, Huawei ADS BU.<span class="entry-detail">Built a large-scale autonomous-driving trajectory clustering pipeline with streaming processing, parallel execution, and hierarchical clustering, producing balanced training data for end-to-end model development.</span>',
     '<strong>2025.06 - 2025.08</strong>, <strong>Algorithm Engineer</strong>, China Telecom Digital Intelligence.<span class="entry-detail">Constructed a military-domain knowledge graph with named entity recognition and relation extraction, and developed an intelligent hospital call-routing system integrating ASR, RAG agents, pretraining, and SFT.</span>'
   ],
 
